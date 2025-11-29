@@ -1,0 +1,12 @@
+opencv-python
+tensorflow
+keras
+torch
+torchvision
+librosa
+soundfile
+numpy
+pandas
+scikit-learn
+nltk
+textblob
